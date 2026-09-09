@@ -11,6 +11,7 @@ elif total>=2500 and total<5000:
   total2=total-total1 
 else:
   total1=total
+  total2=total
 print(f"Total Bill: {total:.2f}") 
 print(f"Discount Bill: {total1:.2f}")
 print(f"Final Bill:{total2:.2f}")
