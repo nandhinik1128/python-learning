@@ -8,5 +8,5 @@ try:
   print("Normal")
  else:
   print("Hot")  
-except:
+except ValueError:
  print("Invalid Input.")
