@@ -1,7 +1,14 @@
-lar=0
-for i in range(0,5,1):
+n=int(input())
+lar=n
+small=n
+for i in range(4):
     n=int(input())
+
     if n>lar:
         lar=n
-print(lar)        
+        
+    if small>n:
+        small=n    
+print(lar)  
+print(small)      
 
