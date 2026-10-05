@@ -4,9 +4,9 @@ Cc=0
 nc=0
 
 for ch in s:
-    if ch in "aeiou":
+    if ch.lower() in "aeiou":
         vC+=1
-    elif ch in "bcdfghjklmnpqrstvwxyz":
+    elif ch.lower() in "bcdfghjklmnpqrstvwxyz":
         Cc+=1
     elif ch.isdigit():
         nc+=1
