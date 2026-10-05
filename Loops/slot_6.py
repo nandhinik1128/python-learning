@@ -1,3 +1,6 @@
 a=list(map(int,input().split()))
 print(min(a))
 print(max(a))
+print(len(a))
+a.sort()
+print(a)
