@@ -1,1 +1,4 @@
-print("'it\'s hero time!'\n\t\t-Ben10")
+#comments
+'''
+multiline commment also known as docstring
+'''

@@ -1,7 +1,13 @@
-a=[10,20,2,14,23]
-b=len(a)
-largest=a[0]
-for i in a:
-    if i>largest:
-        largest=i
-print(largest)
+a=[10,20,30]
+a.append(40)
+a.insert(0,12)#index and value
+a.extend([12,34])#inxexand value
+a.remove(10)#value
+a.pop()#remove the last index value
+print(a)
+print(a.index(12))
+# print(a.sort())
+# a.sort()
+print(sorted(a))
+print(a)
+
