@@ -1,2 +1,1 @@
-print("Hi","Hi",end="...",sep="...")
-print("Hi")
+print("'it\'s hero time!'\n\t\t-Ben10")
