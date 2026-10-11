@@ -1,1 +1,2 @@
-print("a" "b""c","d",sep="/")
+print("Hi","Hi",end="...",sep="...")
+print("Hi")
