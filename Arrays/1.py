@@ -17,3 +17,5 @@ print(b)
 print(a)
 print(a.reverse())
 print(a.count(12))
+#sort--list
+#sorted--list,tuple
