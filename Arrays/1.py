@@ -19,3 +19,5 @@ print(a.reverse())
 print(a.count(12))
 #sort--list
 #sorted--list,tuple
+d={"Nandhini":34,"Selva":45}
+print(d["Selva"])
