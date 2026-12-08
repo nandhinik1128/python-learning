@@ -1,11 +1,7 @@
-a=9
-sum=9
-result=0
-for i in range(1,5,1): 
-    result+=sum
-    a=a-1
-    print(sum,end="+")
-    sum=sum*10+a
+a=[9,6,3,5,9]
 
-print(sum)
-print(result,"\n")
+for j in range (len(a)-1):
+        if a[j]>a[j+1]:
+            a[j],a[j+1]=a[j+1],a[j]
+print(a)
+print(len(a))
