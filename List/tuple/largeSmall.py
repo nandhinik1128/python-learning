@@ -1,0 +1,5 @@
+a=(1,4,5,7,9)
+print(max(a))
+print(min(a))
+f=sorted(a)
+print(f[::-1])     
