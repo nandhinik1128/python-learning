@@ -1,0 +1,5 @@
+s=input()
+r=s.replace(" ",'*')
+m=r.replace("n","u")
+print(r)
+print(m)
